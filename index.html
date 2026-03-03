@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+    <center><h1><mark><em>Calculator</em></mark></h1>
+    <input type="text" id="result" readonly>
+    <br><br>
+    <button onclick="add('1')">1</button>"
+    <button onclick="add('2')">2</button>"
+    <button onclick="add('3')">3</button>"
+    <br><br>
+    <button onclick="add('4')">4</button>"
+    <button onclick="add('5')">5</button>"
+    <button onclick="add('6')">6</button>"
+    <br><br>
+    <button onclick="add('7')">7</button>"
+    <button onclick="add('8')">8</button>"
+    <button onclick="add('9')">9</button>"
+    <br><br>
+    <button onclick="add('0')">0</button>"
+    <br><br>
+    <button onclick="add('*')">*</button>"
+    <button onclick="add('+')">+</button>"
+    <button onclick="add('-')">-</button>"
+    <button onclick="add('/')">/</button>"
+    <br><br>
+    <button onclick="ClearScreen()">C</button>"
+    <button onclick="Calculate()">=</button>"</center>
+    <script>
+        function add(value) {
+            document.getElementById("result").value += value;
+        }
+        function ClearScreen() {
+            document.getElementById("result").value = "";
+        }
+        function Calculate() {
+            var expression = document.getElementById("result").value;
+            document.getElementById("result").value = eval(expression);
+        }
+    </script>
+    
+</body>
+</html>
